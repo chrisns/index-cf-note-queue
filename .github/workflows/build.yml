@@ -12,6 +12,6 @@ permissions:
 
 jobs:
   build:
-    uses: chrisns/.github/.github/workflows/dockerbuild.yml@7ae7944cf269438e99920fdf67b2ef57bac81aa3 # main
+    uses: chrisns/.github/.github/workflows/dockerbuild.yml@1e87d93a53cfb67d60f488b1c798bdda9f6aaec3 # main
     with:
       platforms: linux/amd64,linux/arm64
