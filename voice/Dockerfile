@@ -1,7 +1,7 @@
 # Held on 3.14: torchaudio 2.11 (the last release; see pyproject.toml) ships
 # wheels for cp312-cp314 only, so a 3.15 base fails "uv sync --extra ml". Do not
 # let a bot move this to 3.15 until torchaudio publishes cp315 wheels.
-FROM python:3.14-slim@sha256:ad4308641c214dd1e98c87ff6cc8e1454c4510d75a2ca9ad6669ae86e5dd558a
+FROM python:3.14-slim@sha256:f184ac0582d6fbb935f7398493e0e2dc0a378afb0ee0ce9fe9cf42529e419f76
 
 # VOICE.md section 5 step 3: ffmpeg binary must be on PATH to decode m4a -> wav.
 RUN apt-get update && apt-get install -y --no-install-recommends ffmpeg \
